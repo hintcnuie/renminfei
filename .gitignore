@@ -1,0 +1,22 @@
+# 编译产物与二进制
+build/
+renminfei
+renminfei-terminal
+*.o
+*.dSYM/
+
+# 打包出来的分发包
+*.zip
+
+# 系统文件
+.DS_Store
+
+# AlphaPi 移植报告（另有独立仓库 alpha-pi-one-s-port-report，含板子固件 dump）
+report/
+
+# 板子出厂固件 / 备份（第三方 .mpy，不随源码分发）
+AlphaPi移植/备份/
+
+# Python 缓存
+__pycache__/
+*.pyc
